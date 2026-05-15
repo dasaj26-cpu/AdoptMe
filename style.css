@@ -3,12 +3,26 @@ img {
 }
 
 body {
-	background-color: BBC3B7;
+	background-color:#EFF9E8;
 
 }
 
 
 a {
-	color: #A78BE4;
+	color: #9928A1;
 }
+
+a {
+	text-decoration: none;
+}
+
+h1 {
+	color: black;
+	text-align: center;
+	font family: "Arial",serif;
+	font-size: 60px;
+	text-decoration: underline;
+}
+
+
 
